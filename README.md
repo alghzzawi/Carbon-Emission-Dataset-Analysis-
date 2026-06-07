@@ -1,9 +1,9 @@
 # 🌍 Advanced Python Project (2025/2026)
 ## Carbon Emission Data Analysis
 
-### Student
-#### Mohammad alghzawi
-#### Rashed nofal
+## Student
+- ### Mohammad alghzawi
+- ### Rashed nofal
 
 
 ### 🎓 Course Information
