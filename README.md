@@ -3,7 +3,7 @@
 
 ### Student
 - ### Mohammad Alghzawi
-- ### Rashed Nofal
+- ### Rasheed Nofal
 
 
 ### 🎓 Course Information
