@@ -22,7 +22,7 @@ This project focuses on performing **data analysis and visualization** using Pyt
 - Matplotlib
 - Seaborn
 
-Students will clean, explore, visualize, and interpret real-world carbon emission data to understand environmental and industrial impacts.
+clean, explore, visualize, and interpret real-world carbon emission data to understand environmental and industrial impacts.
 
 ---
 
@@ -37,10 +37,6 @@ Each record includes:
 - Industry sector classification
 - Carbon emission target variable: **Carbon_Emission_tCO2e**
 
-📎 Dataset Source:  
-https://www.kaggle.com/datasets/freshersstaff/carbon-emission-forecasting-dataset  
-
----
 
 ## 🧪 Project Workflow
 
@@ -134,4 +130,3 @@ Answer the following:
 - Matplotlib
 - Seaborn
 - Statsmodels
-
